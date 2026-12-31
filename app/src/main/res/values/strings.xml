@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">El Filósofo</string>
+    <string name="widget_name_2">El Filósofo (2 espacios)</string>
+    <string name="widget_desc_2">Mascota flotante compacta con sol, luna real, pulque y 100 frases.</string>
+    <string name="widget_name_4">El Filósofo (4 espacios)</string>
+    <string name="widget_desc_4">Escena amplia con fogata, ramas de día, luna real y nube de pensamiento.</string>
+</resources>
